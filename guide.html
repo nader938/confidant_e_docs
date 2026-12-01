@@ -178,6 +178,112 @@ Memory (see <a href="#8-memory">section 8</a>).</p>
 under <strong>Conversations</strong>, by its first question. Click it to
 bring it back and carry on; the small × removes it from the list. The
 app keeps the last twelve.</p>
+<h3 id="use-the-web">Use the web</h3>
+<p>An AI only knows what it was trained on, so it cannot tell you
+today's news or what a particular web page says. The
+<strong>Web</strong> menu, under the question box, lets it read web
+pages to help. It starts at <strong>Off</strong>, and has three
+settings:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What the app does</th>
+<th>What leaves your Mac</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Off</strong></td>
+<td>Nothing on the web.</td>
+<td>Nothing.</td>
+</tr>
+<tr>
+<td><strong>Read pages I link</strong></td>
+<td>When your question contains a web address (one starting with
+<code>https://</code>), the app reads that page and the AI answers from
+it. Other questions are answered as usual.</td>
+<td>The site sees an ordinary visit to that page. Your question is not
+sent to anyone.</td>
+</tr>
+<tr>
+<td><strong>Search, with my approval</strong></td>
+<td>As above for linked pages. For any other question, the app searches
+the web, reads the first three pages found, and the AI answers from
+them.</td>
+<td>Only search words that you have seen and approved, sent to the
+search service DuckDuckGo. The pages read see an ordinary visit.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Linking a page.</strong> Put the address in the question:
+"Summarise <a
+href="https://example.org/report">https://example.org/report</a> in five
+points." Up to three addresses are read.</p>
+<p><strong>Approving a search.</strong> With <strong>Search, with my
+approval</strong>, the selected AI first turns your question into a few
+plain search words, leaving out personal details such as names and
+numbers. A box then shows those words before anything is sent:</p>
+<ul>
+<li><strong>Search</strong> sends the words as shown. Edit them first if
+they say more than you want to share, or if they miss the point.</li>
+<li><strong>Ask without the web</strong> answers this one question from
+the AI alone.</li>
+<li><strong>Cancel</strong> goes back with nothing asked and nothing
+sent.</li>
+</ul>
+<p>The words are suggested by the AI you have selected. With a local AI,
+that happens on your Mac. With Claude selected, your question has
+already gone to Anthropic, as everything does with Claude.</p>
+<p>Under the answer, <strong>From the web</strong> lists the pages that
+were read. Click one to open it in your browser and check the answer
+against it.</p>
+<p>What to know:</p>
+<ul>
+<li><strong>What is never sent to the web:</strong> your question as you
+typed it, the conversation so far, your Memory, and the answer.</li>
+<li><strong>A site learns which page was read, and from what internet
+address.</strong> That is the same as opening the page in a browser. It
+does not learn why.</li>
+<li><strong>It reads ordinary pages of text.</strong> PDF files, pages
+that need a sign-in, and pages that build themselves with scripts cannot
+be read. Long pages are read from the top: about 1,500 words of a page
+you link, or about 500 words of each page a search finds.</li>
+<li><strong>Check what matters.</strong> The AI can misread a page, and
+a page can be wrong. Small local AIs make more of these mistakes than
+large ones.</li>
+<li>A <strong>Compare blind</strong> question is looked up once, so both
+AIs answer from the same pages. A <strong>Question set</strong> never
+uses the web.</li>
+<li>If the search or the page cannot be reached, nothing is asked, and a
+message says why. Set <strong>Web</strong> to <strong>Off</strong> to
+ask without it.</li>
+</ul>
+<h3 id="write-up-a-conversation">Write up a conversation</h3>
+<p><strong>Summary</strong>, in the sidebar, turns the conversation on
+screen into a short document for someone who was not there.</p>
+<ol type="1">
+<li>Choose a layout:
+<ul>
+<li><strong>Report:</strong> the full picture under headings: summary,
+conclusions, details, open questions, next steps.</li>
+<li><strong>Brief:</strong> half a page: what was asked, up to five key
+points, next steps.</li>
+<li><strong>Minutes:</strong> topics discussed, decisions, action items,
+open points.</li>
+</ul></li>
+<li>Press <strong>Write it</strong>. The selected AI writes the summary
+into the box.</li>
+<li>Read it and correct anything that is wrong. The text is Markdown:
+<code>#</code> starts a heading, <code>-</code> a bullet point,
+<code>**bold**</code>.</li>
+<li>Press <strong>Save as Word</strong> or <strong>Save as PDF</strong>
+and choose where to put the file.</li>
+</ol>
+<p>Any web pages the conversation drew on are listed at the end of the
+file. With a local AI, the summary is written on your Mac. The AI can
+leave things out or get them wrong, so read the summary before you send
+it to anyone.</p>
 <h2 id="7-choose-your-ai">7. Choose your AI</h2>
 <p>The menu at the top, labelled <strong>Clean up with</strong> or
 <strong>Answer with</strong>, lists every AI you can use. Change it
@@ -216,7 +322,13 @@ going:</p>
 Mac.</li>
 <li><strong>Amber, "Online":</strong> the selected AI is Claude, and
 what you write is sent to Anthropic.</li>
+<li><strong>Amber, "Web search on":</strong> you are in Ask with
+<strong>Web</strong> set to <strong>Search, with my approval</strong>.
+Search words you approve will go to a web search. The AI itself still
+runs on this Mac.</li>
 </ul>
+<p>With <strong>Web</strong> set to <strong>Read pages I link</strong>,
+the bar stays green, because nothing about your question is sent.</p>
 <p>At the right of the bar is the <strong>Offline mode</strong> switch.
 While it is on, the app makes no internet connections at all:</p>
 <ul>
@@ -225,6 +337,7 @@ While it is on, the app makes no internet connections at all:</p>
 <li>Apple dictation, which may send speech to Apple, is not started.
 Whisper still works if its model is already downloaded.</li>
 <li>Help does not fetch its recordings.</li>
+<li><strong>Web</strong> is set to Off and cannot be changed.</li>
 </ul>
 <p>The AIs on your Mac carry on working. Use Offline mode when you want
 to be certain, or to show someone that nothing leaves the computer.</p>
@@ -257,6 +370,122 @@ go to Anthropic with the question.</li>
 <li>To forget everything, open Memory, delete the text and press
 <strong>Save</strong>.</li>
 </ul>
+<h3 id="instructions">Instructions</h3>
+<p>Memory is what the AI has learned from your conversations.
+<strong>Instructions</strong>, in the sidebar, is what you tell it
+yourself, once, so that you need not repeat it: who you are, how you
+like answers written, what to keep in mind. For example: "I am a
+clinical psychologist. Answer briefly and in plain words."</p>
+<p>Instructions are given to the AI with every question. Like Memory,
+they are sent to Anthropic if you use Claude.</p>
+<p><strong>Bringing in files written for Claude.</strong> If you already
+use Claude, you may have instructions in a <code>CLAUDE.md</code> file,
+or memory files Claude has kept. Three ways to bring them in:</p>
+<ul>
+<li>When you make a project from a folder that has a
+<code>CLAUDE.md</code>, the app offers to use it as the project's
+instructions. The text is copied; <code>CLAUDE.md</code> itself is not
+changed.</li>
+<li>In the Instructions box, <strong>Import files…</strong> adds the
+text of the Markdown files you pick after what is already there. Read it
+through and take out what does not apply.</li>
+<li>In the Memory box, <strong>Import files…</strong> has the selected
+AI work the files into your notes, keeping what is lasting and leaving
+out what is only about Claude's own tools. The result is shown for you
+to check before you press Save. With no AI selected, the text is added
+as written. How much it reads depends on the AI: the built-in one takes
+in about 2,500 words at a time, a large Ollama model about 15,000, and
+Claude far more. If the files are longer than that, the app says how
+much was read.</li>
+</ul>
+<p>Claude keeps its own files in a hidden folder, <code>.claude</code>,
+in your home folder. In the file panel, press Command-Shift-period to
+show hidden folders.</p>
+<p><strong>Where the files are kept.</strong> Your overall Instructions
+and Memory are two plain files, <code>confidant.md</code> and
+<code>memory.md</code>, in a folder named <code>.confidant</code>. You
+can edit them in any editor; the app reads them when it starts.
+<strong>Show files in Finder</strong>, in the Instructions box, opens
+the folder.</p>
+<p>The first time you open Instructions or Memory, or make a project,
+the app offers to keep that folder in your home folder, as
+<code>~/.confidant</code>, the way Claude keeps <code>~/.claude</code>.
+An app from the App Store cannot reach your home folder by itself, so
+the Mac asks you to approve it:</p>
+<ol type="1">
+<li>Choose <strong>Choose the folder</strong>.</li>
+<li>A file panel opens on your home folder with the name
+<code>.confidant</code> filled in. Press <strong>Use This
+Folder</strong>.</li>
+<li>If the Mac warns that names starting with a dot are reserved for the
+system, choose to use it.</li>
+</ol>
+<p>Anything already kept is moved across. This is asked once. If you
+choose <strong>Not now</strong>, the folder stays in the app's own
+storage, and everything works the same.</p>
+<h3 id="projects">Projects</h3>
+<p>A project keeps one piece of work apart from the rest: a grant, a
+paper, a household matter. Each project is a folder on your Mac, with
+its own conversations, its own Memory and its own Instructions.</p>
+<p><strong>To start one:</strong> in the sidebar, under
+<strong>Conversations</strong>, open the menu that says
+<strong>General</strong> and choose <strong>New project…</strong>.
+Choose or create a folder. The files are laid out the way Claude lays
+out its own:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Where it is kept</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>confidant.md</code></td>
+<td>In the project folder, where you can see it, beside any
+<code>CLAUDE.md</code></td>
+<td>The project's Instructions</td>
+</tr>
+<tr>
+<td><code>memory.md</code></td>
+<td>In <code>.confidant</code>, under <code>projects</code> and the
+project's name</td>
+<td>The project's Memory</td>
+</tr>
+<tr>
+<td><code>conversations</code></td>
+<td>In <code>.confidant</code>, under <code>projects</code> and the
+project's name</td>
+<td>One file for each conversation</td>
+</tr>
+</tbody>
+</table></div>
+<p>In the Instructions box, <strong>Show memory and conversations in
+Finder</strong> opens that folder. All of it is plain Markdown that you
+can read or edit in any editor.</p>
+<p>Because Memory and conversations are kept in <code>.confidant</code>
+and not in the project folder, copying the project folder to another Mac
+carries its <code>confidant.md</code> but not its Memory or
+conversations. To move those too, copy the folder that <strong>Show
+memory and conversations in Finder</strong> opens.</p>
+<p><strong>Working in a project:</strong></p>
+<ul>
+<li>The sidebar lists the project's conversations. Click one to open it
+and carry on from where it stopped. <strong>New conversation</strong>
+starts another; the earlier one stays in its file.</li>
+<li><strong>Memory</strong> and <strong>Instructions</strong> in the
+sidebar open the project's own.</li>
+<li>Your overall Instructions and Memory still apply inside a project.
+The project's are added to them.</li>
+<li>Ratings and comparison results are shared across all projects.</li>
+</ul>
+<p><strong>General</strong>, in the same menu, is everything outside a
+project, and works as before. <strong>Remove from this list</strong>
+takes a project off the menu and leaves its folder and files
+untouched.</p>
+<p>Projects need the sidebar, so the window must be wide enough to show
+it.</p>
 <h2 id="9-save-and-open-files">9. Save and open files</h2>
 <p>The app keeps your current text and conversation automatically. Files
 are for keeping more than one, or moving work somewhere else.</p>
@@ -326,6 +555,15 @@ often the AI judge preferred it, and its average star rating.</p>
 <tr>
 <td>Text you send to Claude, and your Memory notes with it</td>
 <td>To Anthropic, under your own API key</td>
+</tr>
+<tr>
+<td>A page you link, with <strong>Web</strong> on</td>
+<td>The site sees an ordinary visit. Your question is not sent.</td>
+</tr>
+<tr>
+<td>A web search</td>
+<td>Only the search words you approved go to DuckDuckGo; the pages read
+see an ordinary visit</td>
 </tr>
 <tr>
 <td>Speech, with Whisper</td>
