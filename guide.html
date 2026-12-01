@@ -480,6 +480,42 @@ sidebar open the project's own.</li>
 The project's are added to them.</li>
 <li>Ratings and comparison results are shared across all projects.</li>
 </ul>
+<p><strong>Bringing in conversations you had with Claude.</strong> In a
+project, open the project menu and choose <strong>Import conversations
+from Claude…</strong>. Pick the files, tick the conversations you want,
+and press <strong>Import</strong>. Each becomes a conversation in the
+project that you can read, or carry on with any AI, including one on
+your Mac.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Where the conversation was</th>
+<th>The file to pick</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude Code, or the Code tab of the Claude app</td>
+<td>A <code>.jsonl</code> file in <code>~/.claude/projects/</code>, in
+the folder named after your project. In the file panel, press
+Command-Shift-G and type <code>~/.claude/projects</code>.</td>
+</tr>
+<tr>
+<td>claude.ai, or the Chat tab of the Claude app</td>
+<td>In Claude, open Settings, then Privacy, and choose <strong>Export
+data</strong>. Anthropic emails you a link to a zip file. Open the zip
+and pick <code>conversations.json</code>.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Only what you asked and what Claude answered is brought in. Tool use,
+files Claude read and its working notes are left out, as are pictures
+and attachments. The answers are marked "Claude (imported)".</p>
+<p>A long conversation may be more than a small AI can read at once. If
+the AI says the conversation is too long to carry on, open
+<strong>Memory</strong> and choose <strong>Add this
+conversation</strong>, then start a new conversation: the notes carry
+the substance forward.</p>
 <p><strong>General</strong>, in the same menu, is everything outside a
 project, and works as before. <strong>Remove from this list</strong>
 takes a project off the menu and leaves its folder and files
