@@ -403,10 +403,14 @@ in your home folder. In the file panel, press Command-Shift-period to
 show hidden folders.</p>
 <p><strong>Where the files are kept.</strong> Your overall Instructions
 and Memory are two plain files, <code>confidant.md</code> and
-<code>memory.md</code>, in a folder named <code>.confidant</code>. You
-can edit them in any editor; the app reads them when it starts.
-<strong>Show files in Finder</strong>, in the Instructions box, opens
-the folder.</p>
+<code>confidant_memory.md</code>, in a folder named
+<code>.confidant</code>. You can edit them in any editor; the app reads
+them when it starts. <strong>Show files in Finder</strong>, in the
+Instructions box, opens the folder.</p>
+<p>confidant·e does not change Claude's files. It reads a
+<code>CLAUDE.md</code> or a Claude conversation only when you ask it to,
+it does not use Claude's file names, and it will not keep its files in a
+folder inside <code>.claude</code>.</p>
 <p>The first time you open Instructions or Memory, or make a project,
 the app offers to keep that folder in your home folder, as
 <code>~/.confidant</code>, the way Claude keeps <code>~/.claude</code>.
@@ -428,10 +432,10 @@ storage, and everything works the same.</p>
 paper, a household matter. Each project is a folder on your Mac, with
 its own conversations, its own Memory and its own Instructions.</p>
 <p><strong>To start one:</strong> in the sidebar, under
-<strong>Conversations</strong>, open the menu that says
-<strong>General</strong> and choose <strong>New project…</strong>.
-Choose or create a folder. The files are laid out the way Claude lays
-out its own:</p>
+<strong>Conversations</strong>, open the menu that says <strong>Project:
+General</strong> and choose <strong>New project…</strong>. Choose or
+create a folder. The files are laid out the way Claude lays out its
+own:</p>
 <div class="table"><table>
 <thead>
 <tr>
@@ -448,7 +452,7 @@ out its own:</p>
 <td>The project's Instructions</td>
 </tr>
 <tr>
-<td><code>memory.md</code></td>
+<td><code>confidant_memory.md</code></td>
 <td>In <code>.confidant</code>, under <code>projects</code> and the
 project's name</td>
 <td>The project's Memory</td>
